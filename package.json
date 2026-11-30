@@ -16,7 +16,7 @@
     "tauri": "pnpm --filter @language-teacher/app tauri"
   },
   "devDependencies": {
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "fallow": "^3.49.0",
     "oxfmt": "^0.80.0",
     "turbo": "^2.11.13",
