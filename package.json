@@ -17,8 +17,8 @@
   },
   "devDependencies": {
     "@types/node": "^26.6.12",
-    "fallow": "^3.56.0",
-    "oxfmt": "^0.82.0",
+    "fallow": "^3.59.0",
+    "oxfmt": "^0.83.0",
     "turbo": "^2.11.14",
     "typescript": "7.0.2"
   },
